@@ -1,0 +1,61 @@
+/* Import Google Font - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #e3f2fd;
+  color: white;
+}
+.container {
+  position: relative;
+  background-image: url("images/bg.png");
+  padding: 25px;
+  border-radius: 28px;
+  min-width: 380px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+header,
+.imgs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.imgs img {
+  width: 48px;
+  margin-right: 10px;
+}
+
+header .chip {
+  width: 60px;
+}
+.container .card-details {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.name-number h6 {
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+.number {
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+.name {
+  margin-top: 20px;
+}
